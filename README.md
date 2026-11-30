@@ -19,4 +19,4 @@ pip install requests
 python3 model/vat_long_term_model.py
 ```
 
-Revenue counts inflation commission only (no block fees, MEV or hardware), and the stake distribution is held constant. Corrections and operator data welcome: open an issue or reply in the discussion.
+Break-even = (VAT + server costs) / (5% inflation commission + block fees), with the stake distribution held constant. Block fees, server costs and SOL price are inputs at the top of the script; the block-fee rate (0.33% of stake per year) is calibrated on operator P&Ls from the discussion. Corrections and operator data welcome: open an issue or reply in the discussion.
